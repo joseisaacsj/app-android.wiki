@@ -18,15 +18,15 @@ Está orientada a usuarios sin experiencia en finanzas. Ofrece un glosario bási
 AVANCES REALIZADOS HASTA ESTA VERSIÓN (v0.5)
 ----------------------------------------------------
 
-✔ Estructura funcional con 2 pantallas principales: Glosario y Presupuesto.
-✔ Implementación de navegación con BottomNavigationView.
-✔ Fragmento de Glosario con GridView que lista conceptos clave (ahorro, crédito, gasto, etc.).
-✔ Fragmento de Presupuesto que toma un ingreso mensual y sugiere distribución por categorías (50% necesidades, 30% ahorro, 20% gustos).
-✔ Diseño básico con XML.
-✔ Implementación inicial de base de datos SQLite para guardar presupuestos (estructura creada).
-✔ Proyecto subido al repositorio de GitHub Classroom.
-✔ Archivo README.md actualizado con changelog e instrucciones.
-✔ Wiki del proyecto creada y vinculada al repositorio.
+- Estructura funcional con 2 pantallas principales: Glosario y Presupuesto.
+- Implementación de navegación con BottomNavigationView.
+- Fragmento de Glosario con GridView que lista conceptos clave (ahorro, crédito, gasto, etc.).
+- Fragmento de Presupuesto que toma un ingreso mensual y sugiere distribución por categorías (50% necesidades, 30% ahorro, 20% gustos).
+- Diseño básico con XML.
+- Implementación inicial de base de datos SQLite para guardar presupuestos (estructura creada).
+- Proyecto subido al repositorio de GitHub Classroom.
+- Archivo README.md actualizado con changelog e instrucciones.
+- Wiki del proyecto creada y vinculada al repositorio.
 
 ----------------------------------------------------
 CAMBIOS REALIZADOS (CHANGELOG)
@@ -59,23 +59,22 @@ Versión 0.5 - Módulo 5
 PRÓXIMOS PASOS
 ----------------------------------------------------
 
-▶ Validar formularios (evitar campos vacíos o errores).
-▶ Agregar almacenamiento de presupuestos reales en SQLite o Firebase.
-▶ Mejorar diseño visual de la interfaz (colores, íconos, feedback).
-▶ Pruebas en diferentes tamaños de pantalla.
-▶ Preparar presentación final para el Módulo 8.
+- Validar formularios (evitar campos vacíos o errores).
+- Agregar almacenamiento de presupuestos reales en SQLite o Firebase.
+- Mejorar diseño visual de la interfaz (colores, íconos, feedback).
+- Pruebas en diferentes tamaños de pantalla.
+- Preparar presentación final para el Módulo 8.
 
 ----------------------------------------------------
-ENLACES IMPORTANTES
-----------------------------------------------------
+ENLACES IMPORTANTES:
 
-🔗 Repositorio GitHub Classroom: 
+# Repositorio GitHub Classroom: 
 [PEGA AQUÍ TU ENLACE DE REPOSITORIO]
 
-🔗 README.md (vista en GitHub): 
+# README.md (vista en GitHub): 
 [https://github.com/joseisaacsj/app-android/blob/main/README.md]
 ----------------------------------------------------
 
-Este archivo sirve como documentación escrita de los avances del Módulo 5. Resume lo entregado hasta esta fase, y acompaña el código fuente publicado en GitHub Classroom.
+Este archivo sirve como documentación escrita de los avances del Módulo 5.
 
-Fin del documento.
+Fin.
