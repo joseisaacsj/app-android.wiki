@@ -1,6 +1,6 @@
-==============================================
+==============================
 ACTUALIZACIÓN DEL PROYECTO - MÓDULO 5 (v0.5)
-==============================================
+==============================
 
 Nombre del proyecto: Finanzas Personales Inteligentes
 Versión: 0.5
